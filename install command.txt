@@ -1,0 +1,9 @@
+pip install tensorflow
+
+import sys
+!"{sys.executable}" -m pip install tensorflow==2.20.0
+
+https://chatgpt.com/share/6a00f7fe-7870-8321-b188-08b0627f8763
+
+g++ bfs.cpp -fopenmp -o bfs
+./bfs
